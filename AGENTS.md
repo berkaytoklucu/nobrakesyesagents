@@ -5,7 +5,7 @@ Godot 4 mobil Hyper-Casual (NoBrakes): Rastgele dikey zigzag yolda otomatik iler
 Sağa basılı tutup kaydırınca sola, sola basılı tutup kaydırınca sağa drift atar.
 
 ## Mimari ve Klasör Sınırları
-- **Blender Ajanı:** Sadece `assets/models/` klasörüne yazar (`.blend` ve `.glb`).
+- **Blender Ajanı:** Her zaman yüklü olan Blender skill'ini kullanarak modelleme, export (`.glb`) ve önizleme render işlemlerini yürütür. Sadece `assets/models/` klasörüne yazar.
 - **Godot Ajanı:** Sadece `scenes/` ve `scripts/` klasörlerine yazar (`.tscn` ve `.gd`).
 - İki ajan birbirinin klasöründeki dosyalara dokunmaz.
 
