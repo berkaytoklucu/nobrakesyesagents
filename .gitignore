@@ -1,0 +1,13 @@
+# Godot 4+ cache/import dosyalari
+.godot/
+.import/
+export.cfg
+export_presets.cfg
+
+# Blender yedekleri
+*.blend1
+*.blend2
+
+# Isletim sistemi
+.DS_Store
+Thumbs.db
